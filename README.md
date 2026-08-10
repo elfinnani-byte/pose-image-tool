@@ -23,4 +23,5 @@ negative_prompt = "blurry, low quality, extra limbs, deformed hands, ***fire, fl
 ## 한계
 
 - 손가락, 발가락 등의 디테일이 뭉개짐 (일부  negative prompt로 보정 가능)
-- OpenPose로는 관절 위치만을 확인하기 때문에 디테일한 방향을 제대로 인식하지 못함
+- OpenPose로는 관절 위치만을 확인하기 때문에 디테일한 방향을 제대로 인식하지 못해 include hand, include face를 true로 적용함
+- 얼굴이 이상하게 나와 include face는 적용 삭제
